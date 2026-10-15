@@ -1,6 +1,6 @@
-# Week-specific environment files
-week-2/.env
-week-2/.env.local
+# Local environment files (keep .env.example templates tracked)
+.env
+.env.local
 infrastructure/terraform.tfstate*
 
 # Ansible artifacts
@@ -31,4 +31,3 @@ ENV/
 # Local development
 .env.local
 .env*.local
-week-2/.env

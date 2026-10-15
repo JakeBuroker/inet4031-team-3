@@ -64,10 +64,10 @@ else
     check_fail "week-2/nginx.conf not found"
 fi
 
-if [ -d "$REPO_ROOT/week-2/app" ]; then
-    check_pass "week-2/app/ directory exists"
+if [ -f "$REPO_ROOT/app/Dockerfile" ]; then
+    check_pass "app/Dockerfile exists"
 else
-    check_fail "week-2/app/ directory not found"
+    check_fail "app/Dockerfile not found"
 fi
 
 # =========================================
@@ -114,7 +114,7 @@ if command -v docker &> /dev/null; then
     if [ -z "$COMPOSE_STATUS" ]; then
         check_warn "Could not read docker compose status (stack may not be running)"
     else
-        HEALTHY_COUNT=$(echo "$COMPOSE_STATUS" | grep -c "healthy" || echo "0")
+        HEALTHY_COUNT=$(printf '%s\n' "$COMPOSE_STATUS" | grep -c '(healthy)' || true)
         if [ "$HEALTHY_COUNT" -ge 2 ]; then
             check_pass "db and flask report healthy ($HEALTHY_COUNT healthy; nginx has no healthcheck defined)"
         else
@@ -136,9 +136,9 @@ if command -v curl &> /dev/null; then
     if [ -f "$REPO_ROOT/week-2/.env" ]; then
         HOST_PORT=$(grep -E "^HOST_PORT=" "$REPO_ROOT/week-2/.env" | cut -d '=' -f2)
     fi
-    HOST_PORT="${HOST_PORT:-8080}"
+    HOST_PORT="${HOST_PORT:-8083}"
 
-    HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" "http://localhost:${HOST_PORT}/health" 2>/dev/null || echo "000")
+    HTTP_CODE=$(curl --connect-timeout 3 --max-time 10 -s -o /dev/null -w "%{http_code}" "http://localhost:${HOST_PORT}/health" 2>/dev/null) || HTTP_CODE="000"
     if [ "$HTTP_CODE" == "200" ]; then
         check_pass "Nginx responds on http://localhost:${HOST_PORT}/health (HTTP $HTTP_CODE)"
     elif [ "$HTTP_CODE" != "000" ]; then
