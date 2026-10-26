@@ -64,3 +64,6 @@ document as each week's wiki directions require.
 1. Check the troubleshooting notes in the wiki.
 2. Consult with your team's System Admin and QA roles.
 3. Contact the course instructor if blocked.
+
+## Video
+https://mediaspace.umn.edu/media/t/1_2eatcldx
