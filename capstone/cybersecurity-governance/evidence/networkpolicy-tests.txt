@@ -1,0 +1,21 @@
+NetworkPolicy connection tests
+Date: 2026-12-03T20:15:22-06:00
+Context: k3d-team3
+
+TEST 1: Nginx -> PostgreSQL
+Expected: BLOCKED
+Command: kubectl exec deployment/nginx -- nc -zvw3 db 5432
+command terminated with exit code 1
+Exit code: 1
+
+TEST 2: PostgreSQL -> Flask
+Expected: BLOCKED
+Command: kubectl exec deployment/db -- nc -zvw3 flask 5000
+command terminated with exit code 1
+Exit code: 1
+
+TEST 3: Nginx -> Flask
+Expected: ALLOWED
+Command: kubectl exec deployment/nginx -- nc -zvw3 flask 5000
+flask (10.43.37.52:5000) open
+Exit code: 0

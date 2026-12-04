@@ -1,0 +1,42 @@
+File: flask-deployment.yaml
+ID: KSV-0014
+Title: Root file system is not read-only
+Line: 24
+Message: Container 'flask' of Deployment 'flask' should set 'securityContext.readOnlyRootFilesystem' to true
+Resolution: Change 'containers[].securityContext.readOnlyRootFilesystem' to 'true'.
+---
+File: flask-deployment.yaml
+ID: KSV-0118
+Title: Default security context configured
+Line: 24
+Message: container flask in default namespace is using the default security context
+Resolution: To enhance security, it is strongly recommended not to rely on the default security context. Instead, it is advisable to explicitly define the required security parameters (such as runAsNonRoot, capabilities, readOnlyRootFilesystem, etc.) within the security context.
+---
+File: flask-deployment.yaml
+ID: KSV-0118
+Title: Default security context configured
+Line: 22
+Message: deployment flask in default namespace is using the default security context, which allows root privileges
+Resolution: To enhance security, it is strongly recommended not to rely on the default security context. Instead, it is advisable to explicitly define the required security parameters (such as runAsNonRoot, capabilities, readOnlyRootFilesystem, etc.) within the security context.
+---
+File: nginx-deployment.yaml
+ID: KSV-0014
+Title: Root file system is not read-only
+Line: 26
+Message: Container 'nginx' of Deployment 'nginx' should set 'securityContext.readOnlyRootFilesystem' to true
+Resolution: Change 'containers[].securityContext.readOnlyRootFilesystem' to 'true'.
+---
+File: nginx-deployment.yaml
+ID: KSV-0118
+Title: Default security context configured
+Line: 26
+Message: container nginx in default namespace is using the default security context
+Resolution: To enhance security, it is strongly recommended not to rely on the default security context. Instead, it is advisable to explicitly define the required security parameters (such as runAsNonRoot, capabilities, readOnlyRootFilesystem, etc.) within the security context.
+---
+File: nginx-deployment.yaml
+ID: KSV-0118
+Title: Default security context configured
+Line: 24
+Message: deployment nginx in default namespace is using the default security context, which allows root privileges
+Resolution: To enhance security, it is strongly recommended not to rely on the default security context. Instead, it is advisable to explicitly define the required security parameters (such as runAsNonRoot, capabilities, readOnlyRootFilesystem, etc.) within the security context.
+---

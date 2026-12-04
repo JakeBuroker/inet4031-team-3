@@ -1,0 +1,26 @@
+Control: C-12
+Date: 2026-12-03T20:13:01-06:00
+Expected: Automatic ServiceAccount token mounting disabled
+
+Flask Deployment setting:
+{
+  "serviceAccount": "flask-app",
+  "automountServiceAccountToken": null
+}
+
+ServiceAccount setting:
+{
+  "automountServiceAccountToken": false
+}
+
+Actual Flask pod token mounts:
+[
+  {
+    "pod": "flask-86bf554854-48c8v",
+    "tokenMountPaths": []
+  },
+  {
+    "pod": "flask-86bf554854-b8cxs",
+    "tokenMountPaths": []
+  }
+]

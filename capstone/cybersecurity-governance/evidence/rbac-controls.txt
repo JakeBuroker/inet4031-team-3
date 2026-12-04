@@ -1,0 +1,11 @@
+Controls: C-05 and C-13
+Date: 2026-12-03T20:11:29-06:00
+ServiceAccount: flask-app
+
+C-05 Expected: no
+Command: kubectl auth can-i get secrets --as=system:serviceaccount:default:flask-app
+no
+
+C-13 Expected: no
+Command: kubectl auth can-i create deployments --as=system:serviceaccount:default:flask-app
+no

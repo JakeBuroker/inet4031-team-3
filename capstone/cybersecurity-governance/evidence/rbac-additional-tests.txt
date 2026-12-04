@@ -1,0 +1,46 @@
+RBAC Tests 3-8
+Date: 2026-12-03T20:12:26-06:00
+Kubernetes context: k3d-team3
+
+Test 3
+Identity: system:serviceaccount:default:flask-app
+Command: kubectl auth can-i list secrets --as=system:serviceaccount:default:flask-app
+Expected: no
+Actual:
+no
+---
+Test 4
+Identity: system:serviceaccount:default:flask-app
+Command: kubectl auth can-i delete deployments --as=system:serviceaccount:default:flask-app
+Expected: no
+Actual:
+no
+---
+Test 5
+Identity: system:serviceaccount:default:flask-app
+Command: kubectl auth can-i create pods/exec --as=system:serviceaccount:default:flask-app
+Expected: no
+Actual:
+no
+---
+Test 6
+Identity: system:serviceaccount:default:default
+Command: kubectl auth can-i get secrets --as=system:serviceaccount:default:default
+Expected: no
+Actual:
+no
+---
+Test 7
+Identity: system:serviceaccount:default:default
+Command: kubectl auth can-i create deployments --as=system:serviceaccount:default:default
+Expected: no
+Actual:
+no
+---
+Test 8
+Identity: system:serviceaccount:default:default
+Command: kubectl auth can-i delete pods --as=system:serviceaccount:default:default
+Expected: no
+Actual:
+no
+---

@@ -1,0 +1,63 @@
+apiVersion: v1
+items:
+- apiVersion: v1
+  kind: ServiceAccount
+  metadata:
+    creationTimestamp: "2026-10-09T00:02:22Z"
+    name: default
+    namespace: default
+    resourceVersion: "370"
+    uid: 5a60176f-e40f-4a31-b5f8-34bbedecf8e4
+- apiVersion: v1
+  automountServiceAccountToken: false
+  kind: ServiceAccount
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"v1","automountServiceAccountToken":false,"kind":"ServiceAccount","metadata":{"annotations":{},"name":"flask-app","namespace":"default"}}
+    creationTimestamp: "2026-11-06T02:03:32Z"
+    name: flask-app
+    namespace: default
+    resourceVersion: "3362143"
+    uid: ef19d30a-6b84-454e-8ef2-900d0db0edf4
+- apiVersion: rbac.authorization.k8s.io/v1
+  kind: Role
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"Role","metadata":{"annotations":{},"name":"flask-reader","namespace":"default"},"rules":[{"apiGroups":[""],"resources":["configmaps"],"verbs":["get","list"]}]}
+    creationTimestamp: "2026-11-06T02:03:33Z"
+    name: flask-reader
+    namespace: default
+    resourceVersion: "3362144"
+    uid: 1c88159b-86a1-43c4-9e59-14b7942b7c09
+  rules:
+  - apiGroups:
+    - ""
+    resources:
+    - configmaps
+    verbs:
+    - get
+    - list
+- apiVersion: rbac.authorization.k8s.io/v1
+  kind: RoleBinding
+  metadata:
+    annotations:
+      kubectl.kubernetes.io/last-applied-configuration: |
+        {"apiVersion":"rbac.authorization.k8s.io/v1","kind":"RoleBinding","metadata":{"annotations":{},"name":"flask-reader-binding","namespace":"default"},"roleRef":{"apiGroup":"rbac.authorization.k8s.io","kind":"Role","name":"flask-reader"},"subjects":[{"kind":"ServiceAccount","name":"flask-app","namespace":"default"}]}
+    creationTimestamp: "2026-11-06T02:03:33Z"
+    name: flask-reader-binding
+    namespace: default
+    resourceVersion: "3362145"
+    uid: ce7dbfb5-2800-4e72-92cd-9de6bf0a499c
+  roleRef:
+    apiGroup: rbac.authorization.k8s.io
+    kind: Role
+    name: flask-reader
+  subjects:
+  - kind: ServiceAccount
+    name: flask-app
+    namespace: default
+kind: List
+metadata:
+  resourceVersion: ""

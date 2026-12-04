@@ -1,0 +1,41 @@
+Controls: C-03, C-04, C-09, C-10, C-11
+Date: 2026-12-03T20:07:20-06:00
+Command: kubectl get deployment flask -o json | jq ...
+
+Expected:
+C-03: Non-root user
+C-04: Read-only root filesystem
+C-09: Privilege escalation disabled
+C-10: All Linux capabilities dropped
+C-11: CPU and memory limits configured
+
+Actual:
+{
+  "podSecurityContext": {},
+  "containers": [
+    {
+      "name": "flask",
+      "securityContext": {
+        "allowPrivilegeEscalation": false,
+        "capabilities": {
+          "drop": [
+            "ALL"
+          ]
+        },
+        "readOnlyRootFilesystem": true,
+        "runAsNonRoot": true,
+        "runAsUser": 1000
+      },
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "256Mi"
+        },
+        "requests": {
+          "cpu": "100m",
+          "memory": "128Mi"
+        }
+      }
+    }
+  ]
+}
