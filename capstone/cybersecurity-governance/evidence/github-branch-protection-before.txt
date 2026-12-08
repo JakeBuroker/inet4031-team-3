@@ -1,0 +1,5 @@
+Branch: main
+Pull requests required: Yes
+Passing status checks required: Yes
+Required check: build-and-push
+Verified manually through GitHub settings.
