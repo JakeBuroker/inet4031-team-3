@@ -1,0 +1,18 @@
+before:
+[
+  {
+    "severity": "CRITICAL",
+    "count": 1
+  },
+  {
+    "severity": "HIGH",
+    "count": 129
+  }
+]
+after:
+[
+  {
+    "severity": "HIGH",
+    "count": 67
+  }
+]
