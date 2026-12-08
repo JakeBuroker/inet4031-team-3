@@ -1,0 +1,68 @@
+id,package,installed,fixed,severity,risk,treatment,status
+CVE-2026-109518,apt,3.0.3,3.0.4,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-76642,bsdutils,1:2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78408,bsdutils,1:2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78409,bsdutils,1:2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78410,bsdutils,1:2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-12064,curl,8.14.1-2+deb13u7,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-8458,curl,8.14.1-2+deb13u7,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-54369,libacl1,2.3.2-2+b1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-109518,libapt-pkg7.0,3.0.3,3.0.4,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-76642,libblkid1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78408,libblkid1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78409,libblkid1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78410,libblkid1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-12064,libcurl4t64,8.14.1-2+deb13u7,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-8458,libcurl4t64,8.14.1-2+deb13u7,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-76642,liblastlog2-2,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78408,liblastlog2-2,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78409,liblastlog2-2,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78410,liblastlog2-2,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-76642,libmount1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78408,libmount1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78409,libmount1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78410,libmount1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2025-69720,libncursesw6,6.5+20250216-2,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-103111,libpcre2-8-0,10.46-1~deb13u2,10.46-1~deb13u3,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-76642,libsmartcols1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78408,libsmartcols1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78409,libsmartcols1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78410,libsmartcols1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-119373,libsqlite3-0,3.46.1-7+deb13u2,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-119374,libsqlite3-0,3.46.1-7+deb13u2,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-119379,libsqlite3-0,3.46.1-7+deb13u2,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-107494,libssl3t64,3.5.7-1~deb13u2,3.5.10-1~deb13u1,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-124709,libssl3t64,3.5.7-1~deb13u2,3.5.10-1~deb13u1,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-84782,libssl3t64,3.5.7-1~deb13u2,3.5.7-1~deb13u3,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-16742,libsystemd0,257.13-1~deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2025-69720,libtinfo6,6.5+20250216-2,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-16742,libudev1,257.13-1~deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-76642,libuuid1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78408,libuuid1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78409,libuuid1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78410,libuuid1,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-124851,libzstd1,1.5.7+dfsg-1,1.5.7+dfsg-1+deb13u1,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-76642,login,1:4.16.0-2+really2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78408,login,1:4.16.0-2+really2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78409,login,1:4.16.0-2+really2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78410,login,1:4.16.0-2+really2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-76642,mount,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78408,mount,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78409,mount,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78410,mount,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2025-69720,ncurses-base,6.5+20250216-2,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2025-69720,ncurses-bin,6.5+20250216-2,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-107494,openssl,3.5.7-1~deb13u2,3.5.10-1~deb13u1,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-124709,openssl,3.5.7-1~deb13u2,3.5.10-1~deb13u1,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-84782,openssl,3.5.7-1~deb13u2,3.5.7-1~deb13u3,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-107494,openssl-provider-legacy,3.5.7-1~deb13u2,3.5.10-1~deb13u1,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-124709,openssl-provider-legacy,3.5.7-1~deb13u2,3.5.10-1~deb13u1,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-84782,openssl-provider-legacy,3.5.7-1~deb13u2,3.5.7-1~deb13u3,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-9538,perl-base,5.40.1-6+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-76642,util-linux,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78408,util-linux,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78409,util-linux,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-78410,util-linux,2.41.5-0+deb13u1,,HIGH,R-04,Monitor: no fixed version reported; rescan before next release,Open; no risk acceptance approval recorded
+CVE-2026-85091,zlib1g,1:1.3.dfsg+really1.3.1-1+b1,1:1.3.dfsg+really1.3.1-1+deb13u1,HIGH,R-02,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-23949,jaraco.context,5.3.0,6.1.0,HIGH,R-03,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
+CVE-2026-24049,wheel,0.45.1,0.46.2,HIGH,R-03,Mitigate: evaluate compatible update and regression test,Open; no risk acceptance approval recorded
