@@ -58,8 +58,6 @@ jobs:
         run: cp week-2/.env.example week-2/.env
 
       - name: Bring up the application stack
-        env:
-          COMPOSE_BAKE: "false"
         run: docker compose -f week-2/docker-compose.yml up -d --build --wait
 
       - name: Install k6
@@ -69,7 +67,7 @@ jobs:
           sudo mv /tmp/k6-v0.47.0-linux-amd64/k6 /usr/local/bin/k6
 
       - name: Run k6 smoke test threshold gate
-        run: k6 run week-9/smoke-test.js
+        run: k6 run -e BASE_URL=http://localhost:8083 week-9/smoke-test.js
 
       - name: Tear down the application stack
         if: always()
