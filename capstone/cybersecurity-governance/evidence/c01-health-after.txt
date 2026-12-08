@@ -1,0 +1,4 @@
+Flask health check:
+{"status":"ok"}
+Nginx to Flask health check:
+{"status":"ok"}

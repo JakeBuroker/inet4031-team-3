@@ -1,0 +1,3 @@
+NAME                     IMAGE                              READY
+flask-779b6ccb89-b6sbz   week-2-flask:team3-remediated-v2   true
+flask-779b6ccb89-v6snm   week-2-flask:team3-remediated-v2   true

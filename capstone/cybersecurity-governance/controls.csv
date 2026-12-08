@@ -1,5 +1,5 @@
 id,area,control,test,expected,status,evidence
-C-01,Image,No fixable CRITICAL vulnerabilities in Flask image,Trivy image scan,Zero fixable CRITICAL findings,Fail,evidence/trivy-image-before.json
+C-01,Image,No fixable CRITICAL vulnerabilities in Flask image,Trivy image scan,Zero fixable CRITICAL findings,Pass,evidence/trivy-image-after.json
 C-02,Repository,No exposed secrets in Git history,Gitleaks full-history scan,Zero unresolved secrets,Pass,evidence/gitleaks-report.json
 C-03,Kubernetes workload,Flask containers run as non-root,Inspect Flask Deployment securityContext,Non-root user configured,Pass,evidence/flask-security-controls.txt
 C-04,Kubernetes workload,Flask containers use read-only root filesystem,Inspect Flask container securityContext,Read-only root filesystem enabled,Pass,evidence/flask-security-controls.txt
