@@ -5,7 +5,7 @@
 **Specialization:** Cybersecurity and Governance
 **Status:** Proposed
 
-**##Specialization focus##**
+##**Specialization focus**##
 Cybersecurity and Governance: assess the existing StatusTracker platform, remediate findings, verify controls and deliver repeatable audit evidence. Recovery is an additional demonstration of reproducibility.
 
 **##Context##**
