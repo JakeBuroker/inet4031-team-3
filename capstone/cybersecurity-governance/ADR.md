@@ -53,6 +53,6 @@ Save the environment checkpoint and tool versions (TOOL-VERSIONS.txt and require
 In the final client presentation, run the evidence collector live, walk through one control and its evidence, compare before-and-after scans and explain one accepted risk. In addition, demonstrate application recovery and revalidate controls; record actual recovery time. The five-minute target applies only to the evidence collector. This demonstration complements rather than replaces mandatory track criteria.
 
 ## References
-[Team 3 Repository](https://github.com/JakeBuroker/inet4031-team-3)
-[Cybersecurity and Governance track](https://github.com/INET4031-Labs/inet4031-track-cybersecurity-governance)
-[Local VM reference (individual Ubuntu setup; adapt where applicable)](https://github.com/INET4031-Labs/inet4031-capstone-guide/blob/main/LOCAL-VM.md)
+- [Team 3 Repository](https://github.com/JakeBuroker/inet4031-team-3)
+- [Cybersecurity and Governance track](https://github.com/INET4031-Labs/inet4031-track-cybersecurity-governance)
+- [Local VM reference (individual Ubuntu setup; adapt where applicable)](https://github.com/INET4031-Labs/inet4031-capstone-guide/blob/main/LOCAL-VM.md)
