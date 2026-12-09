@@ -1,0 +1,16 @@
+id,area,control,test,expected,status,evidence
+C-01,Image,No fixable CRITICAL vulnerabilities in Flask image,Trivy image scan,Zero fixable CRITICAL findings,Pass,evidence/trivy-image-after.json
+C-02,Repository,No exposed secrets in Git history,Gitleaks full-history scan,Zero unresolved secrets,Pass,evidence/gitleaks-report.json
+C-03,Kubernetes workload,Flask containers run as non-root,Inspect Flask Deployment securityContext,Non-root user configured,Pass,evidence/flask-security-controls.txt
+C-04,Kubernetes workload,Flask containers use read-only root filesystem,Inspect Flask container securityContext,Read-only root filesystem enabled,Pass,evidence/flask-security-controls.txt
+C-05,RBAC,Flask ServiceAccount cannot read Secrets,Test permissions using kubectl auth can-i,Permission denied,Pass,evidence/rbac-controls.txt
+C-06,Network,Default-deny ingress protects application pods,Inspect Kubernetes NetworkPolicies,Default-deny policy applies,Pass,evidence/networkpolicy-inspection.txt
+C-07,Network,Unauthorized pods cannot access PostgreSQL,Inspect NetworkPolicies and test blocked connections,Unauthorized connections blocked,Pass,evidence/networkpolicy-tests.txt
+C-08,Process,Changes to main require pull requests and CI checks,Inspect GitHub rules and workflow results,Pull requests and passing checks required,Pass,evidence/github-branch-protection-before.txt
+C-09,Kubernetes workload,Flask containers prevent privilege escalation,Inspect container securityContext,allowPrivilegeEscalation false,Pass,evidence/flask-security-controls.txt
+C-10,Kubernetes workload,Flask containers drop unnecessary Linux capabilities,Inspect container securityContext,All Linux capabilities dropped,Pass,evidence/flask-security-controls.txt
+C-11,Kubernetes workload,Flask containers have CPU and memory limits,Inspect Flask Deployment resources,CPU and memory limits configured,Pass,evidence/flask-security-controls.txt
+C-12,RBAC,Flask pods do not automatically mount ServiceAccount tokens,Inspect Pod and ServiceAccount configuration,Automatic token mounting disabled,Pass,evidence/c12-token-mount.txt
+C-13,RBAC,Flask ServiceAccount cannot create Deployments,Run kubectl auth can-i create deployments,Permission denied,Pass,evidence/rbac-controls.txt
+C-14,Process,Pull requests run automated Trivy scans,Inspect GitHub Actions workflows and runs,Trivy runs on pull requests,Fail,evidence/ci-before.yml
+C-15,Configuration,No unresolved HIGH or CRITICAL manifest misconfigurations,Review Trivy configuration scan,Zero unresolved HIGH or CRITICAL findings,Fail,evidence/trivy-config-high-findings.txt

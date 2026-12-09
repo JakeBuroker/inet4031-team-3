@@ -1,0 +1,5 @@
+2026-12-08T18:27:25-06:00
+Context: k3d-team3
+Namespace: default
+Image: week-2-flask:team3-remediated-v2
+Read-only capture; no build/deploy or control edits.

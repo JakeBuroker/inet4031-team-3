@@ -1,0 +1,58 @@
+2026-12-08T17:22:02-06:00
+k3d-team3
+
+Identity: system:serviceaccount:default:flask-app
+Command: kubectl --context k3d-team3 auth can-i get secrets --as=system:serviceaccount:default:flask-app
+Expected: no
+Actual:
+no
+Exit code: 1
+
+Identity: system:serviceaccount:default:flask-app
+Command: kubectl --context k3d-team3 auth can-i create deployments --as=system:serviceaccount:default:flask-app
+Expected: no
+Actual:
+no
+Exit code: 1
+
+Identity: system:serviceaccount:default:flask-app
+Command: kubectl --context k3d-team3 auth can-i list secrets --as=system:serviceaccount:default:flask-app
+Expected: no
+Actual:
+no
+Exit code: 1
+
+Identity: system:serviceaccount:default:flask-app
+Command: kubectl --context k3d-team3 auth can-i delete deployments --as=system:serviceaccount:default:flask-app
+Expected: no
+Actual:
+no
+Exit code: 1
+
+Identity: system:serviceaccount:default:flask-app
+Command: kubectl --context k3d-team3 auth can-i create pods/exec --as=system:serviceaccount:default:flask-app
+Expected: no
+Actual:
+no
+Exit code: 1
+
+Identity: system:serviceaccount:default:default
+Command: kubectl --context k3d-team3 auth can-i get secrets --as=system:serviceaccount:default:default
+Expected: no
+Actual:
+no
+Exit code: 1
+
+Identity: system:serviceaccount:default:default
+Command: kubectl --context k3d-team3 auth can-i create deployments --as=system:serviceaccount:default:default
+Expected: no
+Actual:
+no
+Exit code: 1
+
+Identity: system:serviceaccount:default:default
+Command: kubectl --context k3d-team3 auth can-i delete pods --as=system:serviceaccount:default:default
+Expected: no
+Actual:
+no
+Exit code: 1
