@@ -7,6 +7,26 @@ observability, security hardening, and backup/recovery.
 
 **The full in-depth lab instructions for every week are in the "Wiki" tab of each week's lab repository.**
 
+## How to run this
+
+StatusTracker is Team 3’s incident-tracking app. The Cybersecurity and Governance capstone shows how to rebuild the app and collect evidence that its security controls work.
+
+### Rebuild and verify
+
+1. Start on the designated clean demo VM. Clone the team repository and open it.
+
+   ```bash
+   git clone https://github.com/JakeBuroker/inet4031-team-3.git
+   cd inet4031-team-3
+   ```
+
+2. Follow the [capstone runbook](capstone/cybersecurity-governance/RUNBOOK.md) in order. It covers checking the installed tools, creating local database credentials, building the Flask image, starting Docker Compose, and deploying StatusTracker to the `team3` k3d cluster. It also covers applying the security controls and restoring Prometheus.
+3. Run the Environment Checkpoint described in the runbook. Open StatusTracker, save a test incident, and refresh the page to confirm the incident is still there.
+4. Run the evidence collector using the runbook instructions. It saves the security results in a new timestamped folder. Check that the scans finished and compare the results with the [control matrix](capstone/cybersecurity-governance/controls.csv).
+
+For the demo, use the runbook’s cleanup steps for the designated demo environment. Rebuild from GitHub, then repeat the checkpoint, app test, and evidence collection. Record any missing or incorrect instructions in `capstone/cybersecurity-governance/REBUILD-GAPS.md`.
+
+
 ## Team
 
 **Team Name:** INET 4031 Team 3 
