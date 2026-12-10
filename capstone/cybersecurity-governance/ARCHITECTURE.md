@@ -13,7 +13,7 @@ Our capstone builds on the existing StatusTracker application. We are adding sec
 The diagram shows the existing Team 3 application design and the proposed capstone additions on an isolated local VM. The final Kubernetes distribution, deployment method, and component names must match the demo team's implementation.
 
 
-<img width="950" height="1042" alt="image" src="https://github.com/user-attachments/assets/ecfc4798-b7eb-457a-af90-2b077052a347" />
+<img width="987" height="502" alt="image" src="https://github.com/user-attachments/assets/3f684fdc-9d50-42c0-892d-7b24f8a88731" />
 
 
 
