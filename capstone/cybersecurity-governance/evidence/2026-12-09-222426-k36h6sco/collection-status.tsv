@@ -1,0 +1,33 @@
+check	exit_code	classification
+git-commit	0	command completed; review evidence
+git-status	0	command completed; review evidence
+tool-trivy	0	command completed; review evidence
+tool-gitleaks	0	command completed; review evidence
+tool-kubectl	0	command completed; review evidence
+tool-git	0	command completed; review evidence
+image-identity	0	command completed; review evidence
+image-scan	0	command completed; review evidence
+manifest-scan	0	command completed; review evidence
+secrets-history	1	scanner findings; review report
+pods	0	command completed; review evidence
+flask-settings	0	command completed; review evidence
+serviceaccount	0	command completed; review evidence
+token-mounts	0	command completed; review evidence
+networkpolicies	0	command completed; review evidence
+rbac-flask-app-get-secrets	1	matches predicted no
+rbac-flask-app-create-deployments	1	matches predicted no
+rbac-flask-app-list-secrets	1	matches predicted no
+rbac-flask-app-delete-deployments	1	matches predicted no
+rbac-flask-app-create-pods-exec	1	matches predicted no
+rbac-default-get-secrets	1	matches predicted no
+rbac-default-create-deployments	1	matches predicted no
+rbac-default-delete-pods	1	matches predicted no
+blocked-nginx-db	1	connection failed; inspect stderr/policy to establish cause
+blocked-db-flask	1	connection failed; inspect stderr/policy to establish cause
+allowed-nginx-flask	0	command completed; review evidence
+allowed-flask-db	0	command completed; review evidence
+health-flask	0	matches status ok
+health-nginx-flask	0	matches status ok
+tool-kube-score	0	command completed; review evidence
+kube-score	1	scanner findings; review report
+checkov	NA	venv not available; supplementary scan not run

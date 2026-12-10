@@ -1,0 +1,9 @@
+2026-12-09T22:24:32-06:00
+Command: kubectl --context k3d-team3 -n default exec deployment/nginx -- nc -zvw3 db 5432
+Expected: blocked
+Actual:
+
+Stderr:
+command terminated with exit code 1
+
+Exit code: 1

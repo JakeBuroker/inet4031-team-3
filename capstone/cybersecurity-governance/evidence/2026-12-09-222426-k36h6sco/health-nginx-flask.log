@@ -1,0 +1,9 @@
+2026-12-09T22:24:35-06:00
+Command: kubectl --context k3d-team3 -n default exec deployment/nginx -- wget -T 5 -qO- http://flask:5000/health
+Expected: {"status":"ok"}
+Actual:
+{"status":"ok"}
+
+Stderr:
+
+Exit code: 0

@@ -1,0 +1,9 @@
+2026-12-09T22:24:32-06:00
+Command: kubectl --context k3d-team3 -n default auth can-i delete deployments --as=system:serviceaccount:default:flask-app
+Expected: no (exit 1)
+Actual:
+no
+
+Stderr:
+
+Exit code: 1

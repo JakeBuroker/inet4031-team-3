@@ -1,0 +1,9 @@
+2026-12-09T22:24:35-06:00
+Command: kubectl --context k3d-team3 -n default exec deployment/flask -- python3 -c 'import socket; s=socket.create_connection(("db",5432),3); s.close(); print("Connected")'
+Expected: allowed
+Actual:
+Connected
+
+Stderr:
+
+Exit code: 0

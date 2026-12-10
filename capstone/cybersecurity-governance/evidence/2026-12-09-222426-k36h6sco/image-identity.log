@@ -1,0 +1,8 @@
+2026-12-09T22:24:27-06:00
+Command: docker image inspect --format '{{.Id}} {{json .RepoTags}}' week-2-flask:team3-remediated-v2
+Actual:
+sha256:f33353b7f4300fa9b33da2525be6f7c49d2a2a96d0a021a71f8eb85a0e4c8c3a ["team3-compose-flask:latest","week-2-flask:team3-remediated-v2"]
+
+Stderr:
+
+Exit code: 0
