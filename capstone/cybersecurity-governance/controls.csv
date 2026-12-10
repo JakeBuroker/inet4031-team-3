@@ -1,6 +1,6 @@
 id,area,control,test,expected,status,evidence
 C-01,Image,No fixable CRITICAL vulnerabilities in Flask image,Trivy image scan,Zero fixable CRITICAL findings,Pass,evidence/trivy-image-after.json
-C-02,Repository,No exposed secrets in Git history,Gitleaks full-history scan and evidence/gitleaks-triage.md review,Zero unresolved secrets,Pass,evidence/2026-12-08-182725-a5tgbbrj/gitleaks-report.json
+C-02,Repository,No exposed secrets in Git history,Gitleaks full-history scan and evidence/gitleaks-triage.md review,Zero unresolved secrets,Pass,evidence/2026-12-09-222426-k36h6sco/gitleaks-report.json
 C-03,Kubernetes workload,Flask containers run as non-root,Inspect Flask Deployment securityContext,Non-root user configured,Pass,evidence/flask-security-controls.txt
 C-04,Kubernetes workload,Flask containers use read-only root filesystem,Inspect Flask container securityContext,Read-only root filesystem enabled,Pass,evidence/flask-security-controls.txt
 C-05,RBAC,Flask ServiceAccount cannot read Secrets,Test permissions using kubectl auth can-i,Permission denied,Pass,evidence/rbac-controls.txt
