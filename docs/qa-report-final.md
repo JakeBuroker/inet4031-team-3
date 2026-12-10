@@ -45,11 +45,11 @@ Evidence paths in this report are relative to `capstone/cybersecurity-governance
 
 **Expected:** Zero unresolved findings across the Git history scanned.
 
-**Actual Result:** Our December 8 run reported six findings. We documented all six as false positives involving public signing-key fingerprints. Zero findings remained unresolved in that run.
+**Actual Result:** Our December 8 run reported six findings. We documented all six as false positives involving public signing-key fingerprints. Zero findings remained unresolved in that run. The December 9 practice rebuild reported eight findings, all involving the same public signing-key fingerprint; zero remained unresolved in that run.
 
-**Status:** Pass for the saved December 8 run. Rerun on the final merged commit pending.
+**Status:** Pass for the saved December 8 and 9 runs. Rerun on the final merged commit pending.
 
-**Notes:** See `evidence/2026-12-08-182725-a5tgbbrj/gitleaks-report.json` and `evidence/gitleaks-triage.md`.
+**Notes:** See `evidence/2026-12-08-182725-a5tgbbrj/gitleaks-report.json`, `evidence/2026-12-09-222426-k36h6sco/gitleaks-report.json`, and `evidence/gitleaks-triage.md`.
 
 ---
 
@@ -61,7 +61,7 @@ Evidence paths in this report are relative to `capstone/cybersecurity-governance
 
 **Actual Result:** The December 8 rerun recorded the expected `no` for all eight permission checks across `flask-app` and `default`. The collector recorded the expected blocked results for Nginx → PostgreSQL and PostgreSQL → Flask. It also recorded successful allowed connections for Nginx → Flask and Flask → PostgreSQL.
 
-**Status:** Saved results match the recorded predictions. Independent rebuild verification pending.
+**Status:** Saved results match the recorded predictions. The December 9 practice rebuild repeated all eight permission checks and four network tests with the expected exit codes; see `evidence/2026-12-09-222426-k36h6sco/collection-status.tsv`. Shared VM verification is pending.
 
 **Notes:** See `evidence/qa-week12-20261208-172202/rbac-checks.txt` and `evidence/2026-12-08-182725-a5tgbbrj/collection-status.tsv`. A blocked check's exit code can also come from a failed lookup or unavailable service. Save the error output and verify that the destination is healthy on the rerun.
 
@@ -87,24 +87,24 @@ Evidence paths in this report are relative to `capstone/cybersecurity-governance
 
 **Expected:** The checkpoint passes, the app saves and retrieves the test incident, and the collector writes a new timestamped folder in under five minutes. The fresh evidence supports the matrix statuses.
 
-**Actual Result:** The dry run stopped at Step 10. The `capstone/runbook` checkout had `RUNBOOK.md` and was missing `collect-evidence.py`, so the collector did not start. The December 8 collector result above came from an earlier run.
+**Actual Result:** Mohamed's December 9 practice rebuild on his own RHEL VM initially stopped at Step 10 because the old branch lacked `collect-evidence.py`. After switching to `main` and pulling, the collector ran in **8.65 seconds** with `Collection incomplete: False` (commit `81dec01`). The gap log records three Ready nodes, running application and monitoring pods, and both health endpoints working. The collector recorded 62 HIGH and 0 CRITICAL image findings, all eight predicted RBAC denials, two unsuccessful blocked connections and two successful allowed connections. The test-incident write/read result is not recorded.
 
-**Status:** Pending successful rerun from a fresh clone with both files.
+**Status:** Practice rebuild and evidence collection completed. Test-incident verification and the designated Shared VM rebuild remain pending.
 
-**Notes:** Record the branch and commit tested, checkpoint result, app test, collector runtime, and new evidence folder. Record the missing-script issue and its verified fix in `REBUILD-GAPS.md`.
+**Notes:** See `REBUILD-GAPS.md` and `evidence/2026-12-09-222426-k36h6sco/run-summary.txt`, `collection-status.tsv`, and `image-counts.json`. Record the test-incident result and designated Shared VM verification when completed.
 
 ---
 
 ## Summary
 
-**Overall Status:** Saved results reviewed. Final rebuild verification and QA sign-off are pending.
+**Overall Status:** Saved results and successful practice rebuild documented. Final Shared VM verification and QA confirmation of the updated results are pending.
 
-**Blockers:** The Step 10 dry run stopped because the runbook branch was missing the evidence collector. We still need a completed run from the same GitHub branch we will use for the demo.
+**Blockers:** The missing-script issue was resolved. The designated Shared VM rebuild and test-incident verification are still needed.
 
 **Corrective Actions Taken:** We updated the Flask image and rescanned it. The saved reports show critical findings dropped from one to zero. We also fixed the CI smoke-test setup in PR #73. The subsequent `main` run passed build, load testing, and the security scan. Trivy still skips pull requests.
 
 **QA Sign-Off:**
 
-By signing below, QA certifies that all required validation checks have been executed and all deliverables meet the acceptance criteria.
+The signature below is from the December 9 review. QA confirmation of the updated practice rebuild results and final outstanding checks is pending.
 
 **QA Signature:** __________Tomas Fuerst__________ **Date:** _____December 9th, 2026_____
