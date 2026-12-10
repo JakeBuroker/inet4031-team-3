@@ -1,0 +1,38 @@
+[
+  {
+    "ID": "KSV-0014",
+    "Severity": "HIGH",
+    "Title": "Root file system is not read-only",
+    "Message": "Container 'flask' of Deployment 'flask' should set 'securityContext.readOnlyRootFilesystem' to true"
+  },
+  {
+    "ID": "KSV-0118",
+    "Severity": "HIGH",
+    "Title": "Default security context configured",
+    "Message": "container flask in default namespace is using the default security context"
+  },
+  {
+    "ID": "KSV-0118",
+    "Severity": "HIGH",
+    "Title": "Default security context configured",
+    "Message": "deployment flask in default namespace is using the default security context, which allows root privileges"
+  },
+  {
+    "ID": "KSV-0014",
+    "Severity": "HIGH",
+    "Title": "Root file system is not read-only",
+    "Message": "Container 'nginx' of Deployment 'nginx' should set 'securityContext.readOnlyRootFilesystem' to true"
+  },
+  {
+    "ID": "KSV-0118",
+    "Severity": "HIGH",
+    "Title": "Default security context configured",
+    "Message": "container nginx in default namespace is using the default security context"
+  },
+  {
+    "ID": "KSV-0118",
+    "Severity": "HIGH",
+    "Title": "Default security context configured",
+    "Message": "deployment nginx in default namespace is using the default security context, which allows root privileges"
+  }
+]

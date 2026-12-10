@@ -1,0 +1,10 @@
+[
+  {
+    "pod": "flask-789657757c-m58qf",
+    "tokenMounts": []
+  },
+  {
+    "pod": "flask-789657757c-srrfg",
+    "tokenMounts": []
+  }
+]

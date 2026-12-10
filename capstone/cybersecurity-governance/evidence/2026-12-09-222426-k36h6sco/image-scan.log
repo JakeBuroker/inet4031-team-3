@@ -1,0 +1,14 @@
+2026-12-09T22:24:27-06:00
+Command: trivy image --scanners vuln --timeout 85s --format json --output /home/ghost2026/inet4031-team-3/capstone/cybersecurity-governance/evidence/2026-12-09-222426-k36h6sco/trivy-image.json week-2-flask:team3-remediated-v2
+Actual:
+
+Stderr:
+2026-12-09T22:24:27-06:00	INFO	[vuln] Vulnerability scanning is enabled
+2026-12-09T22:24:28-06:00	INFO	[python] Licenses acquired from one or more METADATA files may be subject to additional terms. Use `--debug` flag to see all affected packages.
+2026-12-09T22:24:28-06:00	INFO	Detected OS	family="debian" version="13.8"
+2026-12-09T22:24:28-06:00	INFO	[debian] Detecting vulnerabilities...	os_version="13" pkg_num=109
+2026-12-09T22:24:28-06:00	INFO	Number of language-specific files	num=1
+2026-12-09T22:24:28-06:00	INFO	[python-pkg] Detecting vulnerabilities...
+2026-12-09T22:24:28-06:00	WARN	Using severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.77/guide/scanner/vulnerability#severity-selection for details.
+
+Exit code: 0

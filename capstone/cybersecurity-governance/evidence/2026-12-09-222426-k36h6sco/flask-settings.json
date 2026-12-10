@@ -1,0 +1,33 @@
+{
+  "replicas": 2,
+  "serviceAccount": "flask-app",
+  "automount": null,
+  "podSecurityContext": {},
+  "containers": [
+    {
+      "name": "flask",
+      "image": "week-2-flask:team3-remediated-v2",
+      "securityContext": {
+        "allowPrivilegeEscalation": false,
+        "capabilities": {
+          "drop": [
+            "ALL"
+          ]
+        },
+        "readOnlyRootFilesystem": true,
+        "runAsNonRoot": true,
+        "runAsUser": 1000
+      },
+      "resources": {
+        "limits": {
+          "cpu": "500m",
+          "memory": "256Mi"
+        },
+        "requests": {
+          "cpu": "100m",
+          "memory": "128Mi"
+        }
+      }
+    }
+  ]
+}

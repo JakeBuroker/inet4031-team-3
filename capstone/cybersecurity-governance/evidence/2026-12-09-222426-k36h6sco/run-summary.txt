@@ -1,0 +1,5 @@
+Elapsed seconds: 8.65
+Collection incomplete: False
+Review reports and predictions before updating controls.csv.
+Collection success does not mean all controls pass or risks are accepted.
+GitHub protection/workflow runs require separate review; ci-at-run.yml records configuration only.
